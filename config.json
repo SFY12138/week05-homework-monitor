@@ -1,0 +1,67 @@
+{
+  "targets": [
+    {
+      "name": "百度搜索",
+      "address": "https://www.baidu.com",
+      "protocol": "http",
+      "expected": "200 OK",
+      "retry_count": 2
+    },
+    {
+      "name": "网易首页",
+      "address": "https://www.163.com",
+      "protocol": "http",
+      "expected": "200 OK",
+      "retry_count": 2
+    },
+    {
+      "name": "GitHub",
+      "address": "https://github.com",
+      "protocol": "http",
+      "expected": "200 OK",
+      "retry_count": 2
+    },
+    {
+      "name": "MySQL服务",
+      "address": "localhost:3306",
+      "protocol": "tcp",
+      "expected": "Connected",
+      "retry_count": 2
+    },
+    {
+      "name": "本身SSH",
+      "address": "localhost:22",
+      "protocol": "tcp",
+      "expected": "Connected",
+      "retry_count": 2
+    },
+    {
+      "name": "无效服务",
+      "address": "https://not-exist-domain-123.com",
+      "protocol": "http",
+      "expected": "Fail",
+      "retry_count": 2
+    },
+    {
+      "name": "B站 API",
+      "address": "https://api.bilibili.com/x/web-interface/nav",
+      "protocol": "http",
+      "expected": "200 OK",
+      "retry_count": 2
+    },
+    {
+      "name": "Raw 文本文件",
+      "address": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
+      "protocol": "http",
+      "expected": "Contains \"Go\"",
+      "retry_count": 2
+    },
+    {
+      "name": "慢速响应模拟",
+      "address": "https://httpbin.org/delay/5",
+      "protocol": "http",
+      "expected": "200 OK",
+      "retry_count": 2
+    }
+  ]
+}

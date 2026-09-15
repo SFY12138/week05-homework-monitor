@@ -1,0 +1,19 @@
+=== 服务健康探测报告 ===
+生成时间: 2026-04-16 16:05:20
+总目标数: 9
+成功数: 5
+失败数: 4
+成功率: 55.56%
+平均响应时间: 458.370011ms
+响应最慢的服务: 慢速响应模拟 (3.00 秒)
+
+=== 详细结果 ===
+MySQL服务: 成功, 响应时间: 19.4097ms
+百度搜索: 成功, 响应时间: 118.2138ms
+B站 API: 成功, 响应时间: 142.7464ms
+GitHub: 成功, 响应时间: 421.2639ms
+Raw 文本文件: 成功, 响应时间: 411.173ms
+本身SSH: 失败, 响应时间: 799.8µs (错误: dial tcp 127.0.0.1:22: connectex: No connection could be made because the target machine actively refused it.)
+无效服务: 失败, 响应时间: 911.9µs (错误: Get "https://not-exist-domain-123.com": dial tcp: lookup not-exist-domain-123.com: no such host)
+网易首页: 失败, 响应时间: 10.3623ms (错误: 期望: 200 OK, 实际: 403 Forbidden)
+慢速响应模拟: 失败, 响应时间: 3.0004493s (错误: Get "https://httpbin.org/delay/5": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
